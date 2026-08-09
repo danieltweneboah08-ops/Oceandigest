@@ -1,0 +1,6 @@
+{
+  "name": "OceanDigest",
+  "description": "The ultimate high-retention book condensation and authentic excerpt reading platform featuring a 100-book master catalog, deep procedural chapter engine, and instant AI book summarizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
